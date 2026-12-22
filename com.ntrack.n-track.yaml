@@ -52,15 +52,15 @@ modules:
       - type: archive
         only-arches:
           - aarch64
-        url: https://ntrack.com/flathub/n-track_aarch64_flathub-11.0.0-11669.zip
-        sha256: 5568aee5ec0b7d09255a3189e29d6485d52b2e13b719fe041faeb43f3efe54a0
+        url: https://ntrack.com/flathub/n-track_aarch64_flathub-11.0.0-11680.zip
+        sha256: a09b261baab9a875fd8a5fa492a2d801ce2fc9feecf54055a80ff1c5c807cf34
         dest-filename: ntrack_flathub.zip
         strip-components: 1
       - type: archive
         only-arches:
           - x86_64
-        url: https://ntrack.com/flathub/n-track_x86_64_flathub-11.0.0-11669.zip
-        sha256: 9e80573c61d8b1cc3934924fb0d8004143121d40a39c092791a94010ffdbdb34
+        url: https://ntrack.com/flathub/n-track_x86_64_flathub-11.0.0-11684.zip
+        sha256: 9ad41e8bf89f31b4c8d00e43f46f9ec9bef5eff0c71fe59d03c2309e13163d02
         dest-filename: ntrack_flathub.zip
         strip-components: 1
 
